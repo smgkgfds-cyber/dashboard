@@ -116,3 +116,20 @@ kubectl get pods
 Конфигурация Dashboard:
 
 grafana/dashboards/corporate-overview.json
+
+
+## Технический мониторинг
+
+Для диагностики компонентов используется Docker Compose и Python-скрипт:
+
+```bash
+python scripts/check_services.py
+```
+
+Скрипт проверяет состояние контейнеров и сохраняет отчет в JSON.
+
+Документация:
+
+```text
+docs/service-monitoring.md
+```
