@@ -133,3 +133,27 @@ python scripts/check_services.py
 ```text
 docs/service-monitoring.md
 ```
+
+Безопасность
+
+В проекте реализованы базовые механизмы защиты:
+
+хранение локальных секретов вне Git;
+
+разграничение доступа к PostgreSQL;
+
+отдельные учетные записи Python-приложения и Grafana;
+
+использование Kubernetes Secret для приложения;
+
+проверка разрешенных и запрещенных операций с данными.
+
+Перед запуском необходимо создать локальный файл .env на основе .env.example.
+
+Документация по безопасности:
+
+docs/security.md
+
+security/security-audit.md
+
+security/security-test-report.md
