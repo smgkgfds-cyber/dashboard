@@ -20,3 +20,14 @@ airflow/logs/
 # Python
 __pycache__/
 *.pyc
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Local reports containing sensitive details
+security/local/
+
+# Kubernetes local secrets
+kubernetes/*.local.yaml
